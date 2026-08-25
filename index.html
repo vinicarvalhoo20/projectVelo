@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velo Engenharia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./assets/logo.png">
+</head>
+
+<body>
+
+    <!-- ══════════ NAVBAR ══════════ -->
+    <header id="navbar">
+        <div class="container nav-inner">
+            <a href="#inicio" class="logo">
+                <img src="./assets/logo.png" height="40" />
+                <span class="logo-mark">Velo</span>
+                <span class="logo-name">Engenharia</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#diferenciais">Agenda</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#portfolio">Galeria</a>
+                <a href="#contato">Contato</a>
+                <a href="#contato" class="btn-nav">Solicitar Orçamento</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Drawer mobile -->
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+    <nav class="drawer" id="drawer">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#diferenciais">Agenda</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Galeria</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato" class="btn-drawer">Solicitar Orçamento</a>
+    </nav>
+    <!--ASIDE LATERAL-->
+    <aside id="side-promo" class="side-promo">
+        <button class="side-promo-close" id="side-promo-close" aria-label="Fechar">×</button>
+        <a href="#contato" class="side-promo-link">
+            <img src="./assets/aside.png"
+                alt="Obra sem controle? Resolva com o Sienge — sob medida para sua construtora." />
+        </a>
+    </aside>
+    <!-- ══════════ HERO ══════════ -->
+    <section id="inicio">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?w=1600&h=900&fit=crop&auto=format"
+                alt="Construção civil com guindastes" />
+        </div>
+        <div class="hero-accent">
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-eyebrow">
+                    <div class="line"></div>
+                    <span>Engenharia Civil de Ponta a Ponta</span>
+                </div>
+                <div class="hero-logo-bg" aria-hidden="true">
+                </div>
+                <h1 class="hero-title hero-title-slogan">
+                    Ancorados na <strong>precisão</strong>, movidos pela <strong>inovação</strong>
+                </h1>
+                <img src="./assets/logo.png">
+                <p class="hero-sub">
+                    Projetos de engenharia civil executados com excelência técnica, do planejamento estrutural à
+                    entrega
+                    da obra — dentro do prazo e do orçamento.
+                </p>
+
+                <div class="hero-btns">
+                    <a href="#contato" class="btn-primary">Solicitar Orçamento</a>
+                    <a href="#portfolio" class="btn-outline">Ver Portfólio</a>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- ══════════ SOBRE ══════════ -->
+    <section id="sobre">
+        <div class="container">
+            <div class="sobre-grid">
+                <div class="sobre-img-wrap">
+                    <img src="./assets/rapaz.png" alt="Engenheiros trabalhando no canteiro de obras" />
+                    <div class="sobre-badge">
+                        <div class="num">10</div>
+                        <div class="label">Anos no Mercado</div>
+                    </div>
+                    <div class="sobre-corner"></div>
+                </div>
+                <div>
+                    <div class="section-badge">
+                        <div class="line"></div>
+                        <span>Sobre</span>
+                    </div>
+                    <h2 class="sobre-title">Engenharia que transforma visões em estruturas reais.</h2>
+                    <p class="sobre-text">
+                        A Velo Engenharia nasceu da crença de que projetos de excelência exigem mais do que técnica
+                        —
+                        exigem comprometimento, transparência e visão estratégica. Desde 2016, entregamos obras
+                        residenciais, comerciais e industriais com rigor técnico e prazos cumpridos.
+                    </p>
+                    <p class="sobre-text">
+                        Nossa equipe é formada por engenheiros registrados no CREA, com especialização em
+                        estruturas,
+                        geotecnia e gestão de obras, prontos para atender construtoras, investidores e proprietários
+                        com
+                        soluções personalizadas.
+                    </p>
+                    <div class="sobre-features">
+                        <div class="feature-item"><span><img src="./assets/tickgreen.jpg" height="30"></span>
+                            <p>CREA Registrado</p>
+                        </div>
+                        <div class="feature-item"><span><img src="./assets/tickgreen.jpg" height="30"></span>
+                            <p>Gestão Transparente</p>
+                        </div>
+                        <div class="feature-item"><span><img src="./assets/tickgreen.jpg" height="30"></span>
+                            <p>Prazos Cumpridos</p>
+                        </div>
+                        <div class="feature-item"><span><img src="./assets/tickgreen.jpg" height="30"></span>
+                            <p>Qualidade Garantida</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Propósito e Objetivo -->
+            <div class="proposito-block">
+                <h3 class="proposito-title">O que orienta cada entrega da Velo</h3>
+                <div class="proposito-table">
+                    <div class="proposito-row proposito-head">
+                        <div>Propósito</div>
+                        <div>Objetivo</div>
+                    </div>
+                    <div class="proposito-row">
+                        <div>Decisão segura para o cliente.</div>
+                        <div>Entregar operações prontas, com qualidade premium, prazo controlado e custo compatível
+                            com a realidade de cada negócio.</div>
+                    </div>
+                    <div class="proposito-row">
+                        <div>Foco no cliente.</div>
+                        <div>Entender a operação antes de definir a solução.</div>
+                    </div>
+                    <div class="proposito-row">
+                        <div>Transparência.</div>
+                        <div>Reportar avanço, riscos, decisões e impactos com clareza.</div>
+                    </div>
+                    <div class="proposito-row">
+                        <div>Compromisso.</div>
+                        <div>Assumir a gestão integral para proteger o resultado do cliente.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ DESAFIOS ══════════ -->
+    <section id="desafios">
+        <div class="container">
+            <div class="section-badge">
+                <div class="line"></div>
+                <span>O Problema</span>
+            </div>
+            <h2 class="desafios-title">O resultado da atenção dividida no seu negócio</h2>
+            <div class="desafios-grid">
+                <div class="desafios-cta">
+                    <img src="./assets/obras.png" height="400" alt="Empresário avaliando obra em andamento" />
+                    <div class="desafios-cta-overlay">
+                        <p>Seu negócio<br>precisa faturar!</p>
+                    </div>
+                </div>
+                <div class="desafios-cards">
+                    <div class="desafios-card">
+                        <h3>Prazo incerto</h3>
+                        <p>Sem planejamento integrado, imprevistos e dependências entre equipes comprometem a data
+                            de abertura.</p>
+                    </div>
+                    <div class="desafios-card">
+                        <h3>Custo sem previsibilidade</h3>
+                        <p>Escopos incompletos, retrabalho e aditivos tardios dificultam decisões e pressionam o
+                            investimento.</p>
+                    </div>
+                    <div class="desafios-card">
+                        <h3>Gestão fragmentada</h3>
+                        <p>Múltiplos fornecedores transferem para o cliente a responsabilidade de cobrar, alinhar
+                            e decidir.</p>
+                    </div>
+                    <div class="desafios-card">
+                        <h3>Qualidade em risco</h3>
+                        <p>A execução sem padrão técnico ameaça acabamento, identidade da marca e experiência do
+                            consumidor.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ AGENDA (serviços futuros) ══════════ -->
+    <section id="diferenciais">
+        <div class="container">
+            <div class="section-badge">
+                <div class="line"></div>
+                <span>Agenda</span>
+            </div>
+            <h2 class="agenda-title">Próximos serviços programados</h2>
+            <p class="agenda-sub">Acompanhe o cronograma de obras e serviços que a Velo Engenharia vai iniciar
+                nos próximos meses.</p>
+
+            <div class="agenda-nav">
+                <button class="agenda-arrow" id="agenda-prev" aria-label="Mês anterior">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <div class="agenda-current">
+                    <span id="agenda-month">—</span>
+                    <span id="agenda-year">—</span>
+                </div>
+                <button class="agenda-arrow" id="agenda-next" aria-label="Próximo mês">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="agenda-list" id="agenda-list"></div>
+        </div>
+    </section>
+
+    <!-- ══════════ SERVIÇOS ══════════ -->
+    <section id="servicos">
+        <div class="container">
+            <div class="services-header">
+                <div class="section-badge badge-center">
+                    <div class="line"></div>
+                    <span>Serviços</span>
+                    <div class="line"></div>
+                </div>
+                <h2 class="services-title">O que oferecemos</h2>
+                <p class="services-sub">Soluções completas em engenharia civil para cada etapa do seu
+                    empreendimento, do
+                    projeto à entrega das chaves.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><img src="./assets/icone_1.png" height="60"></div>
+                    <h3 class="service-title">Gerenciamento de Obras</h3>
+                    <p class="service-desc">Coordenação completa do canteiro de obras, garantindo prazos, qualidade
+                        e
+                        conformidade com normas técnicas vigentes.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><img src="./assets/icone_2.png" height="60"></div>
+                    <h3 class="service-title">Projetos Estruturais</h3>
+                    <p class="service-desc">Desenvolvimento de projetos estruturais em concreto armado, metálico e
+                        misto
+                        com rigor técnico e análise computacional.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><img src="./assets/icone_3.png" height="60"></div>
+                    <h3 class="service-title">Edificações Residenciais</h3>
+                    <p class="service-desc">Execução de residências e condomínios com alto padrão de acabamento,
+                        utilizando tecnologias construtivas modernas.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><img src="./assets/icone_4.png" height="60"></div>
+                    <h3 class="service-title">Obras Industriais</h3>
+                    <p class="service-desc">Construção e reforma de galpões, plantas industriais e infraestrutura
+                        logística para grandes operações.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><img src="./assets/icone_5.png" height="60"></div>
+                    <h3 class="service-title">Consultoria Técnica</h3>
+                    <p class="service-desc">Laudos periciais, inspeções técnicas, perícias judiciais e assessoria
+                        especializada para construtoras e investidores.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><img src="./assets/icone_6.png" height="60"></div>
+                    <h3 class="service-title">Infraestrutura Urbana</h3>
+                    <p class="service-desc">Projetos e execução de obras viárias, pontes, contenções e drenagem para
+                        municípios e concessionárias.</p>
+                    <div class="service-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ PORTFÓLIO ══════════ -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="portfolio-header">
+                <div>
+                    <div class="section-badge">
+                        <div class="line"></div>
+                        <span>Galeria</span>
+                    </div>
+                    <h2 class="portfolio-title">Obras Realizadas</h2>
+                </div>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="todos">Todos</button>
+                    <button class="filter-btn" data-filter="comercial">Comercial</button>
+                    <button class="filter-btn" data-filter="residencial">Residencial</button>
+                    <button class="filter-btn" data-filter="industrial">Industrial</button>
+                    <button class="filter-btn" data-filter="infraestrutura">Infraestrutura</button>
+                </div>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card" data-cat="comercial">
+                    <img src="https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?w=600&h=400&fit=crop&auto=format"
+                        alt="Torre Comercial Alphaville" />
+                    <div class="portfolio-overlay"><img src="./assets/imagem_1.png"></div>
+                    <span class="portfolio-year">2024</span>
+                    <div class="portfolio-info">
+                        <div class="portfolio-cat">Edificação Comercial</div>
+                        <div class="portfolio-name">Torre Comercial Alphaville</div>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-cat="residencial">
+                    <img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?w=600&h=400&fit=crop&auto=format"
+                        alt="Condomínio Residencial Parque Verde" />
+                    <div class="portfolio-overlay"><img src="./assets/imagem_2.png"></div>
+                    <span class="portfolio-year">2023</span>
+                    <div class="portfolio-info">
+                        <div class="portfolio-cat">Edificação Residencial</div>
+                        <div class="portfolio-name">Condomínio Parque Verde</div>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-cat="industrial">
+                    <img src="https://images.unsplash.com/photo-1599707254554-027aeb4deacd?w=600&h=400&fit=crop&auto=format"
+                        alt="Galpão Industrial Logiplex" />
+                    <div class="portfolio-overlay"><img src="./assets/imagem_3.png"></div>
+                    <span class="portfolio-year">2023</span>
+                    <div class="portfolio-info">
+                        <div class="portfolio-cat">Obra Industrial</div>
+                        <div class="portfolio-name">Galpão Industrial Logiplex</div>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-cat="comercial">
+                    <img src="https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?w=600&h=400&fit=crop&auto=format"
+                        alt="Edifício Corporativo Meridian" />
+                    <div class="portfolio-overlay"><img src="./assets/imagem_4.png"></div>
+                    <span class="portfolio-year">2022</span>
+                    <div class="portfolio-info">
+                        <div class="portfolio-cat">Edificação Comercial</div>
+                        <div class="portfolio-name">Edifício Corporativo Meridian</div>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-cat="infraestrutura">
+                    <img src="https://images.unsplash.com/photo-1536895058696-a69b1c7ba34f?w=600&h=400&fit=crop&auto=format"
+                        alt="Centro Logístico Brasul" />
+                    <div class="portfolio-overlay"><img src="./assets/imagem_5.png"></div>
+                    <span class="portfolio-year">2022</span>
+                    <div class="portfolio-info">
+                        <div class="portfolio-cat">Infraestrutura</div>
+                        <div class="portfolio-name">Centro Logístico Brasul</div>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-cat="infraestrutura">
+                    <img src="https://images.unsplash.com/photo-1591955506264-3f5a6834570a?w=600&h=400&fit=crop&auto=format"
+                        alt="Viaduto Municipal km 42" />
+                    <div class="portfolio-overlay"><img src="./assets/imagem_6.png"></div>
+                    <span class="portfolio-year">2021</span>
+                    <div class="portfolio-info">
+                        <div class="portfolio-cat">Infraestrutura Urbana</div>
+                        <div class="portfolio-name">Viaduto Municipal km 42</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ CONTATO ══════════ -->
+    <section id="contato">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Info -->
+                <div>
+                    <div class="section-badge">
+                        <div class="line"></div>
+                        <span>Contato</span>
+                    </div>
+                    <h2 class="contact-title">Pronto para iniciar seu próximo projeto?</h2>
+                    <p class="contact-sub">
+                        Preencha o formulário ao lado ou entre em contato diretamente. Nossa equipe retorna em até
+                        24
+                        horas úteis com uma proposta personalizada.
+                    </p>
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <div class="info-label">Endereço</div>
+                                <div class="info-value">XXXXXXXXX, XXX — XXXXXX, XX</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">📞</span>
+                            <div>
+                                <div class="info-label">Telefone</div>
+                                <div class="info-value">+55 (XX) 9XXXX-XXXX</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">✉️</span>
+                            <div>
+                                <div class="info-label">E-mail</div>
+                                <div class="info-value">contato@veloengenharia.com.br</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">⏰</span>
+                            <div>
+                                <div class="info-label">Horário</div>
+                                <div class="info-value">Seg – Sex: 08h às 18h</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário -->
+                <div class="form-box">
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="nome" placeholder="Nome completo *" />
+                            <div class="error-msg" id="nome-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="E-mail *" />
+                            <div class="error-msg" id="email-error"></div>
+                        </div>
+                        <div class="form-row">
+                            <input type="tel" id="telefone" placeholder="Telefone" />
+                            <select id="servico">
+                                <option value="">Serviço desejado</option>
+                                <option>Gerenciamento de Obras</option>
+                                <option>Projetos Estruturais</option>
+                                <option>Edificações Residenciais</option>
+                                <option>Obras Industriais</option>
+                                <option>Consultoria Técnica</option>
+                                <option>Infraestrutura Urbana</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="mensagem" rows="5" placeholder="Descreva seu projeto ou dúvida *"></textarea>
+                            <div class="error-msg" id="mensagem-error"></div>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                        <p class="form-note">Seus dados são protegidos e nunca compartilhados.</p>
+                    </form>
+                    <div class="success-box" id="success-box">
+                        <div class="icon">✅</div>
+                        <h3>Mensagem enviada!</h3>
+                        <p>Em breve nossa equipe entrará em contato com você.</p>
+                        <button onclick="resetForm()">Enviar nova mensagem</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <div class="footer-logo"><span>Velo</span> Engenharia</div>
+                <p class="footer-copy">© <span id="year"></span> Velo Engenharia. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#inicio">Início</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#diferenciais">Agenda</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#portfolio">Portfólio</a>
+                    <a href="#contato">Contato</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ WhatsApp ══════════ -->
+    <a id="whatsapp-btn" href="https://wa.me/5511998001234?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento."
+        target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+    <script src="script.js"></script>
+</body>
+
+</html>
